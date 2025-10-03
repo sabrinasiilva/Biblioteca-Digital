@@ -1,0 +1,20 @@
+1;Dom Casmurro;Machado de Assis;1899;Romance;Disponível
+2;O Cortiço;Aluísio Azevedo;1890;Romance;Disponível
+3;Grande Sertão: Veredas;Guimarães Rosa;1956;Romance;Disponível
+4;Memórias Póstumas de Brás Cubas;Machado de Assis;1881;Romance;Disponível
+5;A Moreninha;Joaquim Manuel de Macedo;1844;Romance;Disponível
+6;Senhora;José de Alencar;1875;Romance;Disponível
+7;Iracema;José de Alencar;1865;Romance;Disponível
+8;O Primo Basílio;José Maria de Eça de Queirós;1878;Romance;Disponível
+9;O Guarani;José de Alencar;1857;Romance;Disponível
+10;Vidas Secas;Graciliano Ramos;1938;Romance;Disponível
+11;A Hora da Estrela;Clarice Lispector;1977;Romance;Disponível
+12;Macunaíma;Mário de Andrade;1928;Romance;Disponível
+13;O Alienista;Machado de Assis;1882;Romance;Disponível
+14;Os Sertões;Euclides da Cunha;1902;Ensaio;Disponível
+15;Capitães da Areia;Jorge Amado;1937;Romance;Disponível
+16;Sagarana;Guimarães Rosa;1946;Contos;Disponível
+17;O Seminarista;Augusto dos Anjos;1872;Romance;Disponível
+18;A Cartomante;Machado de Assis;1884;Conto;Disponível
+19;O Mulato;Aluísio Azevedo;1881;Romance;Disponível
+20;Macbeth;William Shakespeare;1606;Tragédia;Disponível
